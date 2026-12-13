@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the proof and its verification material."
+title: "Noncongruence of the Nielsen components of PSL₂ over finite fields"
+type: software
+authors:
+  - family-names: Wang
+    given-names: Yuanhongde
+    orcid: "https://orcid.org/0009-0002-0915-1481"
+license: MIT

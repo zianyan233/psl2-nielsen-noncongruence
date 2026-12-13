@@ -1,0 +1,14 @@
+{
+  "status": "SOLVED",
+  "review_status": "private candidate, independent review pending; not published",
+  "headline": "Every inner Nielsen component for PSL2(Fq) is noncongruence for all prime powers q >= 4; q=2,3 are congruence exceptions.",
+  "theorems": ["Chen.psl_noncongruence", "Chen.psl_separation"],
+  "lean_files": ["lean/Spine.lean", "lean/Conic.lean", "lean/Sheet.lean", "lean/NoFull.lean", "lean/FullCRT.lean", "lean/Signed.lean", "lean/Words.lean", "lean/Tiny.lean", "lean/Lifts.lean", "lean/Irreducible.lean", "lean/Separation.lean", "lean/Conclusion.lean"],
+  "verify_cmd": "lake env sh verification/kernel.sh && python3 verification/check.py > check.local.json && cmp verification/check.json check.local.json",
+  "lean_version": "4.33.1",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "kernel_replay_seconds": 73.970,
+  "kernel_exit_code": 0,
+  "standard_axiom_reports": 19,
+  "external_inputs": "Chen, Annals 199 (2024), Thm 2.5.2(4)-(5), Situation 2.5.14, Def 5.6.5; small congruence exceptions via Chen arXiv:2510.12003 Cor 5.3 and independent exact checks."
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Noncongruence of the Nielsen components of PSL₂ over finite fields",
+  "authors": [
+    {
+      "given-names": "Yuanhongde",
+      "family-names": "Wang",
+      "orcid": "https://orcid.org/0009-0002-0915-1481"
+    }
+  ],
+  "date": "2026-12-13",
+  "status": "preprint",
+  "version": "1.0.0",
+  "license": "MIT",
+  "pdf": "paper/nielsen.pdf",
+  "tex": "paper/nielsen.tex",
+  "abstract": "Every generating pair of PSL₂(F_q), for every prime power q≥4, has a noncongruence stabilizer under the positive Nielsen action, modulo simultaneous inner conjugacy. For each modulus D an explicit existence proof produces a positive Nielsen word whose homology matrix reduces to the identity modulo D and whose action moves the pair. The smaller cases q=2,3 have congruence stabilizers. This answers the all-components question at the end of Section 5.6 of Chen’s Annals of Mathematics paper; it is not a statement about absolute Nielsen classes or general finite simple groups.",
+  "verification": "12 Lean 4.33.1 modules and 19 standard-only probes; independent exact finite-field and projective group checks. The geometric interpretation is cited, not re-formalized.",
+  "aiDisclosure": "AI tools assisted mathematical exploration, drafting and Lean verification. Independent preprint, not peer-reviewed.",
+  "sourceVenue": "Annals of Mathematics",
+  "sourceUrl": "https://static1.squarespace.com/static/60d92f4398f4bb6a7b5a99c6/t/65dcfcb3b69a510efa7037dd/1708981427968/Chen%2B-%2BNonabelian%2Blevel%2Bstructures%2C%2BNielsen%2Bequivalence%2C%2Band%2BMarkoff%2Btriples.pdf#page=122",
+  "problemSources": [
+    {
+      "label": "Annals of Mathematics 199 (2024) · Chen, §5.6, p. 422",
+      "url": "https://static1.squarespace.com/static/60d92f4398f4bb6a7b5a99c6/t/65dcfcb3b69a510efa7037dd/1708981427968/Chen%2B-%2BNonabelian%2Blevel%2Bstructures%2C%2BNielsen%2Bequivalence%2C%2Band%2BMarkoff%2Btriples.pdf#page=122"
+    }
+  ]
+}

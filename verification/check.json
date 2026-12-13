@@ -1,0 +1,781 @@
+[
+  {
+    "psl_test": {
+      "all_pairs": 36,
+      "generating_pairs": 18,
+      "inner_classes": 3,
+      "inner_components": [
+        [
+          3,
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "order": 6,
+      "signed_triples": 3
+    },
+    "q": 2,
+    "trace_test": {
+      "full": 3,
+      "orbits": 3,
+      "regular": 0,
+      "triples": 8
+    }
+  },
+  {
+    "psl_test": {
+      "all_pairs": 144,
+      "generating_pairs": 96,
+      "inner_classes": 8,
+      "inner_components": [
+        [
+          8,
+          [
+            1,
+            1,
+            3,
+            3
+          ]
+        ]
+      ],
+      "order": 12,
+      "signed_triples": 4
+    },
+    "q": 3,
+    "trace_test": {
+      "full": 4,
+      "orbits": 4,
+      "regular": 0,
+      "triples": 9
+    }
+  },
+  {
+    "psl_test": {
+      "all_pairs": 3600,
+      "generating_pairs": 2280,
+      "inner_classes": 38,
+      "inner_components": [
+        [
+          10,
+          [
+            2,
+            3,
+            5
+          ]
+        ],
+        [
+          10,
+          [
+            2,
+            3,
+            5
+          ]
+        ],
+        [
+          18,
+          [
+            2,
+            3,
+            3,
+            5,
+            5
+          ]
+        ]
+      ],
+      "order": 60,
+      "signed_triples": 38
+    },
+    "q": 4,
+    "trace_test": {
+      "full": 6,
+      "orbits": 9,
+      "regular": 3,
+      "triples": 64
+    }
+  },
+  {
+    "psl_test": {
+      "all_pairs": 3600,
+      "generating_pairs": 2280,
+      "inner_classes": 38,
+      "inner_components": [
+        [
+          10,
+          [
+            2,
+            3,
+            5
+          ]
+        ],
+        [
+          10,
+          [
+            2,
+            3,
+            5
+          ]
+        ],
+        [
+          18,
+          [
+            2,
+            3,
+            3,
+            5,
+            5
+          ]
+        ]
+      ],
+      "order": 60,
+      "signed_triples": 19
+    },
+    "q": 5,
+    "trace_test": {
+      "full": 6,
+      "orbits": 8,
+      "regular": 2,
+      "triples": 35
+    }
+  },
+  {
+    "psl_test": {
+      "all_pairs": 28224,
+      "generating_pairs": 19152,
+      "inner_classes": 114,
+      "inner_components": [
+        [
+          7,
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          7,
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          32,
+          [
+            2,
+            2,
+            3,
+            3,
+            4,
+            4,
+            7,
+            7
+          ]
+        ],
+        [
+          32,
+          [
+            2,
+            2,
+            3,
+            3,
+            4,
+            4,
+            7,
+            7
+          ]
+        ],
+        [
+          36,
+          [
+            2,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            7,
+            7
+          ]
+        ]
+      ],
+      "order": 168,
+      "signed_triples": 57
+    },
+    "q": 7,
+    "trace_test": {
+      "full": 8,
+      "orbits": 13,
+      "regular": 5,
+      "triples": 91
+    }
+  },
+  {
+    "psl_test": {
+      "all_pairs": 254016,
+      "generating_pairs": 214704,
+      "inner_classes": 426,
+      "inner_components": [
+        [
+          54,
+          [
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            7,
+            7,
+            7,
+            9,
+            9
+          ]
+        ],
+        [
+          54,
+          [
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            7,
+            7,
+            7,
+            9,
+            9
+          ]
+        ],
+        [
+          54,
+          [
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            7,
+            7,
+            7,
+            9,
+            9
+          ]
+        ],
+        [
+          54,
+          [
+            2,
+            2,
+            2,
+            7,
+            7,
+            7,
+            9,
+            9,
+            9
+          ]
+        ],
+        [
+          70,
+          [
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            7,
+            7,
+            7,
+            7,
+            9,
+            9,
+            9
+          ]
+        ],
+        [
+          70,
+          [
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            7,
+            7,
+            7,
+            7,
+            9,
+            9,
+            9
+          ]
+        ],
+        [
+          70,
+          [
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            7,
+            7,
+            7,
+            7,
+            9,
+            9,
+            9
+          ]
+        ]
+      ],
+      "order": 504,
+      "signed_triples": 426
+    },
+    "q": 8,
+    "trace_test": {
+      "full": 11,
+      "orbits": 18,
+      "regular": 7,
+      "triples": 512
+    }
+  },
+  {
+    "psl_test": {
+      "all_pairs": 129600,
+      "generating_pairs": 76320,
+      "inner_classes": 212,
+      "inner_components": [
+        [
+          15,
+          [
+            3,
+            3,
+            4,
+            5
+          ]
+        ],
+        [
+          15,
+          [
+            3,
+            3,
+            4,
+            5
+          ]
+        ],
+        [
+          15,
+          [
+            3,
+            3,
+            4,
+            5
+          ]
+        ],
+        [
+          15,
+          [
+            3,
+            3,
+            4,
+            5
+          ]
+        ],
+        [
+          20,
+          [
+            2,
+            4,
+            4,
+            5,
+            5
+          ]
+        ],
+        [
+          20,
+          [
+            2,
+            4,
+            4,
+            5,
+            5
+          ]
+        ],
+        [
+          24,
+          [
+            3,
+            3,
+            4,
+            4,
+            5,
+            5
+          ]
+        ],
+        [
+          24,
+          [
+            3,
+            3,
+            4,
+            4,
+            5,
+            5
+          ]
+        ],
+        [
+          32,
+          [
+            2,
+            2,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5
+          ]
+        ],
+        [
+          32,
+          [
+            2,
+            2,
+            4,
+            4,
+            5,
+            5,
+            5,
+            5
+          ]
+        ]
+      ],
+      "order": 360,
+      "signed_triples": 106
+    },
+    "q": 9,
+    "trace_test": {
+      "full": 9,
+      "orbits": 20,
+      "regular": 11,
+      "triples": 189
+    }
+  },
+  {
+    "psl_test": {
+      "all_pairs": 435600,
+      "generating_pairs": 335280,
+      "inner_classes": 508,
+      "inner_components": [
+        [
+          22,
+          [
+            3,
+            3,
+            5,
+            5,
+            6
+          ]
+        ],
+        [
+          22,
+          [
+            3,
+            3,
+            5,
+            5,
+            6
+          ]
+        ],
+        [
+          30,
+          [
+            2,
+            3,
+            3,
+            5,
+            5,
+            6,
+            6
+          ]
+        ],
+        [
+          30,
+          [
+            2,
+            3,
+            3,
+            5,
+            5,
+            6,
+            6
+          ]
+        ],
+        [
+          36,
+          [
+            2,
+            2,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6
+          ]
+        ],
+        [
+          64,
+          [
+            2,
+            2,
+            3,
+            3,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6,
+            11,
+            11
+          ]
+        ],
+        [
+          72,
+          [
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6,
+            11,
+            11
+          ]
+        ],
+        [
+          72,
+          [
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6,
+            11,
+            11
+          ]
+        ],
+        [
+          80,
+          [
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6,
+            11,
+            11
+          ]
+        ],
+        [
+          80,
+          [
+            2,
+            2,
+            3,
+            3,
+            3,
+            3,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            6,
+            6,
+            11,
+            11
+          ]
+        ]
+      ],
+      "order": 660,
+      "signed_triples": 254
+    },
+    "q": 11,
+    "trace_test": {
+      "full": 11,
+      "orbits": 23,
+      "regular": 12,
+      "triples": 341
+    }
+  },
+  {
+    "q": 13,
+    "trace_test": {
+      "full": 12,
+      "orbits": 24,
+      "regular": 12,
+      "triples": 559
+    }
+  },
+  {
+    "q": 16,
+    "trace_test": {
+      "full": 20,
+      "orbits": 38,
+      "regular": 18,
+      "triples": 4096
+    }
+  },
+  {
+    "q": 17,
+    "trace_test": {
+      "full": 15,
+      "orbits": 32,
+      "regular": 17,
+      "triples": 1241
+    }
+  },
+  {
+    "q": 19,
+    "trace_test": {
+      "full": 16,
+      "orbits": 37,
+      "regular": 21,
+      "triples": 1729
+    }
+  },
+  {
+    "q": 23,
+    "trace_test": {
+      "full": 19,
+      "orbits": 42,
+      "regular": 23,
+      "triples": 3059
+    }
+  },
+  {
+    "q": 25,
+    "trace_test": {
+      "full": 20,
+      "orbits": 50,
+      "regular": 30,
+      "triples": 3925
+    }
+  },
+  {
+    "q": 27,
+    "trace_test": {
+      "full": 19,
+      "orbits": 45,
+      "regular": 26,
+      "triples": 4941
+    }
+  },
+  {
+    "q": 29,
+    "trace_test": {
+      "full": 22,
+      "orbits": 53,
+      "regular": 31,
+      "triples": 6119
+    }
+  },
+  {
+    "q": 31,
+    "trace_test": {
+      "full": 24,
+      "orbits": 58,
+      "regular": 34,
+      "triples": 7471
+    }
+  },
+  {
+    "q": 32,
+    "trace_test": {
+      "full": 36,
+      "orbits": 67,
+      "regular": 31,
+      "triples": 32768
+    }
+  },
+  {
+    "q": 37,
+    "trace_test": {
+      "full": 26,
+      "orbits": 62,
+      "regular": 36,
+      "triples": 12691
+    }
+  },
+  {
+    "q": 41,
+    "trace_test": {
+      "full": 30,
+      "orbits": 74,
+      "regular": 44,
+      "triples": 17261
+    }
+  },
+  {
+    "q": 43,
+    "trace_test": {
+      "full": 29,
+      "orbits": 71,
+      "regular": 42,
+      "triples": 19909
+    }
+  },
+  {
+    "q": 47,
+    "trace_test": {
+      "full": 33,
+      "orbits": 80,
+      "regular": 47,
+      "triples": 25991
+    }
+  },
+  {
+    "q": 49,
+    "trace_test": {
+      "full": 35,
+      "orbits": 97,
+      "regular": 62,
+      "triples": 29449
+    }
+  }
+]

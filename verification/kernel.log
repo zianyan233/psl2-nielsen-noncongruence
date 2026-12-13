@@ -1,0 +1,33 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Compiling Spine
+'Chen.u_of_spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chen.u_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Conic
+'Chen.conic_bound_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chen.marked_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Sheet
+'Chen.Sheet.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chen.Sheet.characteristic_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling NoFull
+'Chen.Sheet.no_full_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling FullCRT
+'Chen.Twists.full_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Signed
+'Chen.Periodic.exchange' depends on axioms: [propext, Quot.sound]
+'Chen.no_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Words
+'Chen.word_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Tiny
+'Chen.not_dihedral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chen.not_tetrahedral' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Lifts
+'Chen.perfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chen.triple_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Irreducible
+'Chen.irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Separation
+'Chen.regular_generated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chen.psl_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Conclusion
+'Chen.psl_noncongruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK: 19 standard-only axiom reports.

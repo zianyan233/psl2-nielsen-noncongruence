@@ -1,0 +1,450 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,geometry,microtype,xcolor,hyperref}
+\geometry{a4paper,margin=28mm,top=23mm,bottom=23mm}
+\definecolor{ink}{HTML}{1B4B6B}
+\hypersetup{colorlinks,linkcolor=ink,citecolor=ink,urlcolor=ink,
+pdftitle={Noncongruence of the Nielsen components of PSL2 over finite fields},
+pdfauthor={Yuanhongde Wang}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\SL}{\operatorname{SL}}
+\newcommand{\PSL}{\operatorname{PSL}}
+\newcommand{\Out}{\operatorname{Out}}
+\newcommand{\FF}{\mathbb F}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\M}{\mathcal M}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\refarx}[1]{\mbox{\href{https://arxiv.org/abs/#1}{arXiv:#1}}}
+\newcommand{\doi}[1]{\mbox{\href{https://doi.org/#1}{doi:#1}}}
+\newcommand{\mat}[4]{\left(\begin{smallmatrix}#1&#2\\#3&#4\end{smallmatrix}\right)}
+\setlength{\emergencystretch}{1em}
+\raggedbottom
+\title{\vspace{-2.0em}\bfseries Noncongruence of the Nielsen components\\of \(\boldsymbol{\mathrm{PSL}_2}\) over finite fields}
+\author{Yuanhongde Wang}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For every prime power \(q\ge4\), every generating pair of \(\PSL_2(\FF_q)\)
+has noncongruence stabilizer under the modular group acting on pairs up to
+simultaneous conjugacy. This answers the question at the end of
+\(\S5.6\) of Chen's paper on nonabelian level structures in the
+nonabelian simple range. The proof uses a necessary condition for a
+transitive congruence action: an elementary unipotent must have a cycle
+whose length equals its permutation order. On a quotient by signed traces,
+such a cycle would saturate the roots of a single recurrence polynomial.
+Applying the same constraint to the trace of a square excludes it.
+\end{abstract}
+
+\section{The question and the action}
+
+Let \(\Pi=\langle u,v\rangle\) be free of rank two. For a finite group \(G\),
+write \(\mathcal E(G)\) for the set of ordered generating pairs of \(G\)
+modulo simultaneous conjugation by \(G\). This is the set of epimorphisms
+\(\Pi\to G\) modulo inner automorphisms of the target. Precomposing by
+inner automorphisms of \(\Pi\) acts trivially. Abelianization identifies
+\(\Out^+(\Pi)\) with \(\SL_2(\ZZ)\); we use its right action by
+precomposition. Put
+\[
+ T=\mat{1}{1}{0}{1},\qquad U=\mat{1}{0}{1}{1},\qquad
+ \Gamma(D)=\ker\big(\SL_2(\ZZ)\to\SL_2(\ZZ/D\ZZ)\big).
+\]
+We write the abelianizations of basis images as columns. Thus \(T\)
+takes \((a,b)\) to \((a,ab)\), and \(U\) takes it to \((ab,b)\).
+A word acts from left to right and its matrix is the product in that
+order. These two matrices generate \(\SL_2(\ZZ)\) by elementary row
+reduction.
+
+\begin{theorem}\label{thm:main}
+Let \(G=\PSL_2(\FF_q)\) with \(q\ge4\). For every point of
+\(\mathcal E(G)\) and every integer \(D\ge1\), some positive word in
+\(T,U\) belongs to \(\Gamma(D)\) and moves that point.
+\end{theorem}
+
+By Chen's monodromy description \cite[Thm.~2.5.2(4)--(5), Situation~2.5.14]{annals},
+\(\mathcal E(G)\) is the geometric fiber of the stack \(\M(G)\)
+over \(\M(1)\), with the indicated modular action. The orbits correspond
+to geometric connected components, whose subgroups are the point
+stabilizers up to conjugacy. Switching to a left action by inverses
+does not change a stabilizer. This is the inner, not the absolute,
+moduli problem; we do not divide by \(\Out(G)\).
+
+\begin{corollary}\label{cor:moduli}
+Every connected component of \(\M(\PSL_2(\FF_q))_{\CC}\) is
+noncongruence for every prime power \(q\ge4\).
+\end{corollary}
+
+\begin{proof}
+Definition~5.6.5 of \cite{annals} asks whether the associated subgroup
+contains \(\Gamma(D)\) for some \(D\ge1\). By Theorem~\ref{thm:main}
+none does.
+\end{proof}
+
+This is the unnumbered question on p.~422 of \cite{annals}, not
+Conjecture~5.6.11, which asks for \emph{some} noncongruence component
+for each nonsolvable group. The simple-group existence theorem of
+Chen, Lubotzky and Tiep \cite{clt} has the latter quantifier.
+For the former problem, \cite[\S5.6]{annals} treats the Markoff
+trace invariant \(-2\) for a density-one set of primes. The absolute
+component-degree bound and eventual prime-field classification in
+\cite[Thm.~1.1 and Cors.~1.4--1.5]{stable} concern a different
+invariant. We will not need transitivity on any specified trace surface.
+
+\paragraph{The two small fields.}
+If no restriction on \(q\) is imposed, the two exceptions are
+\(q=2,3\). The action on the projective line gives
+\(\PSL_2(\FF_2)\cong S_3\) and \(\PSL_2(\FF_3)\cong A_4\):
+the actions are faithful of orders 6 and 12, respectively.
+Both groups are metabelian, hence have only congruence components
+\cite[Cor.~5.3]{survey}. More explicitly, they are the groups of
+invertible affine maps on \(\FF_{q+1}\) for \(q=2,3\), respectively.
+Indeed these groups act faithfully on \(q+1\) points with the same
+orders. The multiplier map has cyclic image of prime order \(q\).
+The multipliers of a generating pair give a nonzero row in \(\FF_q^2\)
+after choosing a generator \(\lambda\) of this cyclic group. By elementary
+operations we may change this row to \((1,0)\). The pair then has the
+form \(t\mapsto\lambda t+c,\ t\mapsto t+d\) with \(d\ne0\). A simultaneous
+affine conjugation sends the first map's fixed point to zero and
+normalizes the translation to \(1\). Conversely these normalized maps
+generate, since conjugating the translation by scalings gives all nonzero
+translations. Thus each nonzero row corresponds to exactly one inner
+class and \(\Gamma(q)\) acts trivially.
+
+\section{A full cycle forced by congruence}\label{sec:crt}
+
+\begin{lemma}\label{lem:crt}
+Suppose a finite nonempty transitive \(\SL_2(\ZZ)\)-set factors through
+reduction modulo a positive integer \(D\). If the permutation induced by
+\(T\) has order \(m\), it has a cycle of length \(m\).
+\end{lemma}
+
+\begin{proof}
+We have \(m\mid D\); the case \(m=1\) is immediate. Fix a point \(P\).
+For each prime \(\ell\mid m\), choose a point \(P V_\ell\) whose
+\(T\)-period has the maximal \(\ell\)-adic valuation \(v_\ell(m)\).
+Write \(D_\ell=\ell^{v_\ell(D)}\). In a word for \(V_\ell\) in \(T,U\),
+replace each signed exponent by an integer agreeing with it modulo
+\(D_\ell\) and zero modulo \(D/D_\ell\). The Chinese remainder theorem
+gives these replacements. The resulting word equals \(V_\ell\) modulo
+\(D_\ell\) and is the identity modulo \(D/D_\ell\). Their product
+\(W\), in any fixed order, therefore agrees with \(V_\ell\) modulo
+\(D_\ell\) for each \(\ell\mid m\).
+
+Choose \(b_\ell\equiv m/\ell\pmod{D_\ell}\) and
+\(b_\ell\equiv0\pmod{D/D_\ell}\). Then \(b_\ell\equiv m/\ell\pmod m\):
+at every other prime dividing \(m\), the integer \(m/\ell\) retains
+that prime's full power in \(m\). We have
+\[
+ W T^{b_\ell} W^{-1}\equiv
+ V_\ell T^{b_\ell} V_\ell^{-1}\pmod D.
+\]
+Indeed modulo \(D_\ell\) the conjugators agree, and modulo \(D/D_\ell\)
+both conjugates are trivial. The right-hand side moves \(P\), so
+\(T^{m/\ell}\) moves \(PW\). This holds for every prime divisor of \(m\).
+The period at \(PW\) divides \(m\) but divides no \(m/\ell\), as required.
+\end{proof}
+
+There is no assumption that \(-I\) belongs to a point stabilizer and
+no identification of geometric and congruence levels. In particular the
+possible factor of two in \cite[Thm.~5.12]{survey} is immaterial.
+The coprime-order criterion in \cite[Thm.~5.14]{survey} proves total
+noncongruence for special generating triples. Here we need only ordinary
+noncongruence but impose no restrictions on the generator orders.
+
+\section{The signed trace action}\label{sec:traces}
+
+Throughout Sections~3--5 we assume \(q\ge4\) and consider only signed
+points arising from generating pairs of \(\PSL_2(F)\), where \(F=\FF_q\).
+Choose lifts \(X,Y\in\SL_2(F)\) of such a pair and set
+\[
+ x=\tr X,\quad y=\tr Y,\quad z=\tr(XY),\qquad
+ K=x^2+y^2+z^2-xyz.
+\]
+Changing lifts replaces \((x,y,z)\) by \((ex,fy,efz)\) for \(e^2=f^2=1\).
+The class of a triple under these changes is a \emph{signed point}.
+It is invariant under simultaneous inner conjugacy. The Cayley--Hamilton
+identity gives the following action:
+\[
+ T:(x,y,z)\longmapsto(x,z,xz-y),\qquad
+ U:(x,y,z)\longmapsto(z,y,yz-x).
+\]
+These formulas respect the sign relation and preserve \(K\). In particular
+the orbit of signed points is an equivariant quotient of the original
+orbit. We never need its injectivity. The move \(TU^{-1}T\) sends
+\((x,y,z)\) to \((y,x,xy-z)\), so the second coordinate can be placed first.
+
+\begin{lemma}\label{lem:regular}
+For \(q\ge4\) every representative of every signed point obtained from
+a generating pair satisfies
+\[
+ K\ne4,\qquad (y,z)\ne(0,0),\qquad
+ (y,x^2,z^2)\ne(0,1,1).
+\]
+\end{lemma}
+
+\begin{proof}
+Write \(A,B\) for the projective images of \(X,Y\). We use that
+\(G\) is nontrivial and perfect. Indeed choose \(s\in F^\times\)
+with \(s^2\ne1\). Commuting the diagonal matrix
+\(\operatorname{diag}(s,s^{-1})\) with the upper and lower elementary
+unipotents gives all such unipotents as commutators, since the respective
+parameters are multiplied by \(s^2-1\) and \(s^{-2}-1\). They generate
+\(\SL_2(F)\), and a nonidentity unipotent has nonidentity projective image.
+
+The span \(V\) of \(I,X,Y,XY\) contains all words in \(X,Y\) and their
+inverses. In fact \(X^{-1}=xI-X\), \(Y^{-1}=yI-Y\), and
+\[
+ YX=xY+yX+(z-xy)I-XY,\qquad XYX=zX+Y-yI.
+\]
+Together with Cayley--Hamilton these identities give stability under right
+multiplication. Since \(A,B\) generate projectively, every member of
+\(\SL_2(F)\) is a scalar multiple of a word, so belongs to \(V\).
+Consequently \(V=M_2(F)\): the two off-diagonal matrix units are
+differences of elementary unipotents and \(I\), and their two products
+give the diagonal units.
+
+The functional \(C\mapsto\tr((XY-YX)C)\) vanishes at \(I,X,Y\)
+by cyclicity. At \(XY\) its value is
+\[
+ (z^2-2)-(xyz-x^2-y^2+2)=K-4.
+\]
+If \(K=4\), nondegeneracy of the trace pairing on \(M_2(F)\)
+would give \(XY=YX\), a contradiction. This argument does not require
+the lifts to generate \(\SL_2(F)\).
+
+Trace zero implies projective square \(1\), and trace with square \(1\)
+implies projective cube \(1\), again by Cayley--Hamilton. If \(y=z=0\),
+then \(B,AB\) generate a group with a cyclic normal subgroup of index
+at most two. If \(y=0,\ x^2=z^2=1\), then
+\(B^2=A^3=(AB)^3=1\) and
+\[
+ 1=(AB)^3=(ABA^{-1})(A^2BA^{-2})(A^3BA^{-3})A^3.
+\]
+The product of the first two conjugates is the third, so they commute.
+All three generate an abelian normal subgroup with cyclic quotient.
+Both cases contradict nontrivial perfectness.
+\end{proof}
+
+\section{Return polynomials and saturation}
+
+Let \(P_n\in F[t]\) be given by \(P_0=0,\ P_1=1\) and
+\(P_{n+2}=tP_{n+1}-P_n\). For \(n\ge1\), \(P_n\) is monic of degree
+\(n-1\), with all exponents congruent to \(n-1\) modulo two.
+Write
+\[
+ B_x=\mat{0}{1}{-1}{x},\qquad
+ B_x^n=P_n(x)B_x-P_{n-1}(x)I\quad(n\ge1).
+\]
+The matrix formula follows by induction. The action of \(T^n\) fixes
+\(x\) and multiplies the column \((y,z)^{\mathsf t}\) by \(B_x^n\).
+Let \(d(x,y,z)\) be the least positive return time of the signed point
+under \(T\).
+
+\begin{lemma}\label{lem:period}
+For a signed point as in Lemma~\ref{lem:regular}, if \(x\ne0\)
+or \(F\) has characteristic two, then for \(n\ge1\),
+\[
+ d(x,y,z)\mid n \quad\Longleftrightarrow\quad P_n(x)=0.
+\]
+For \(x=0\) in any characteristic we have \(d(x,y,z)\mid2\).
+\end{lemma}
+
+\begin{proof}
+A scalar power of \(B_x\) has scalar of square one by its determinant,
+so \(P_n(x)=0\) suffices. Also \(B_0^2=-I\).
+Conversely, under the stated hypothesis a signed return fixes \(x\)
+with first sign \(e=1\); hence \(C=B_x^n\) sends the nonzero column
+\((y,z)^{\mathsf t}\) to \(f(y,z)^{\mathsf t}\) for some \(f^2=1\).
+The other eigenvalue is \(f^{-1}=f\). Writing \(C=aB_x+bI\)
+with \(a=P_n(x)\), we find
+\[
+ 0=(\tr C)^2-4\det C=a^2(x^2-4).
+\]
+If \(a\ne0\), then \(x^2=4\) and the column is an eigenvector of
+\(B_x\). The determinant of that column and its image is
+\(-y^2-z^2+xyz=0\). This gives \(K=4\), contrary to
+Lemma~\ref{lem:regular}.
+\end{proof}
+
+Let \(m\) be the order of \(T\) on a signed orbit from a generating pair.
+Suppose it has a point of period \(m\), represented by \((x,y,z)\).
+For \(0\le i<m\), put
+\[
+ (y_i,y_{i+1})^{\mathsf t}=B_x^i(y,z)^{\mathsf t}.
+\]
+Each pair lies on the conic
+\begin{equation}\label{eq:conic}
+ s^2+t^2-xst=K-x^2.
+\end{equation}
+For fixed \(s\) there are at most two choices of \(t\).
+By moving \(y_i\) to first position and using Lemma~\ref{lem:period},
+\begin{equation}\label{eq:roots}
+ y_i P_m(y_i)=0,\qquad P_m(y_i)=0\ \text{if }\operatorname{char} F=2.
+\end{equation}
+
+\begin{lemma}\label{lem:saturation}
+In characteristic two no such full period exists. In odd characteristic,
+a full period forces \(m\) odd and
+\[
+ \{\pm y_i:0\le i<m\}=\{s\in F:sP_m(s)=0\},\qquad K=2x^2.
+\]
+In particular there is a representative \((x,0,c)\) on the same
+\(T\)-cycle with \(c^2=x^2\).
+\end{lemma}
+
+\begin{proof}
+In characteristic two, the \(m\) pairs are distinct. If \(m=2d+1\),
+then \(P_m\) has degree \(d\) in the variable \(t^2\), so it has at most
+\(d\) distinct roots because squaring is injective. Equations
+\eqref{eq:conic}--\eqref{eq:roots} would give \(m\le2d\).
+If \(m=2d\), then \(P_m(t)=tQ(t^2)\) with \(Q\) of degree \(d-1\).
+For \(s\ne0\) we therefore obtain at most \(2(d-1)\) pairs. For \(s=0\)
+equation \eqref{eq:conic} gives at most one pair, again too few.
+
+In odd characteristic the \(2m\) pairs
+\(\pm(y_i,y_{i+1})\) are distinct. Indeed equality at different times
+would give a return of the signed point at a positive time less than
+\(m\), and equality with its own negative would be the zero vector.
+They satisfy \eqref{eq:conic}, so at least \(m\) distinct first entries
+occur. All are roots of \(tP_m(t)\) by \eqref{eq:roots} and parity.
+If \(m\) were even, \(P_m(0)=0\), and they would all be roots of
+the degree \(m-1\) polynomial \(P_m\). Hence \(m\) is odd, and the
+degree \(m\) polynomial \(tP_m(t)\) has exactly the projected root set,
+which includes zero.
+
+At a time when \(y_i=0\), write \(y_{i+1}=c\).
+The exchange \(TU^{-1}T\) gives \((0,x,-c)\). Its period divides both
+\(2\) and \(m\), so it is fixed by \(T\). Comparison with \((0,-c,-x)\)
+gives \(c^2=x^2\). Thus \(K=2x^2\).
+\end{proof}
+
+\section{Ruling out the full period}
+
+\begin{lemma}\label{lem:none}
+For \(q\ge4\), on the signed orbit of any generating pair of
+\(\PSL_2(\FF_q)\), the order of \(T\) exceeds every cycle length.
+\end{lemma}
+
+\begin{proof}
+Suppose the contrary and retain the notation of
+Lemma~\ref{lem:saturation}. We are in odd characteristic, \(m\) is odd,
+and \(x\ne0\) since \((x,0,c)\) has \(c^2=x^2\) and \(c\ne0\).
+By Lemma~\ref{lem:period} we have \(P_m(x)=0\). The key is to apply
+saturation a second time at a different coordinate.
+
+For \(d\ge1\), the identity
+\begin{equation}\label{eq:double}
+ P_{2d}(x)=xP_d(x^2-2)
+\end{equation}
+follows by comparing the upper-right entries of \(B_x^{2d}\) and
+\((B_x^2)^d\), since \(B_x^2\) has trace \(x^2-2\) and determinant one.
+As \(B_x^m\) is a scalar of square one, \(B_x^{2m}=I\) and
+\(P_{2m}(x)=0\). Equation \eqref{eq:double} implies
+\(P_m(x^2-2)=0\). Also \(x^2-2\ne0\) because \(K=2x^2\ne4\).
+
+Saturation now gives \(y_i=\pm(x^2-2)\) at some time \(i\).
+Move this coordinate to first position and call the new period \(d\).
+Lemma~\ref{lem:period} and parity give \(P_d(x^2-2)=0\).
+By \eqref{eq:double}, \(P_{2d}(x)=0\), so \(m\mid2d\).
+Since \(d\mid m\) and \(m\) is odd we have \(d=m\). Applying
+Lemma~\ref{lem:saturation} at this new point gives
+\[
+ 2x^2=K=2(x^2-2)^2,\qquad (x^2-1)(x^2-4)=0.
+\]
+The option \(x^2=1\) contradicts Lemma~\ref{lem:regular} at \((x,0,c)\).
+Hence \(x^2=4\).
+
+Write \(p=\operatorname{char} F\). Since \(P_n(2)=n\) in \(F\)
+by induction, Lemma~\ref{lem:period} and parity give \(m=p\).
+Starting at \((x,0,c)\), the second coordinate after two twists is
+\(xc\ne0\). Once moved to first position its period divides \(p\)
+but is not \(1\), since \(P_1=1\). Thus it too has period \(m\).
+A final application of Lemma~\ref{lem:saturation} gives
+\(2x^2=2(xc)^2\), whence \(c^2=1\). This contradicts
+\(c^2=x^2\ne1\).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+If a principal subgroup fixed the inner class of a generating pair,
+normality would make it fix every point of its orbit, hence also every
+point of its signed quotient. Lemmas~\ref{lem:crt} and \ref{lem:none}
+contradict one another on that quotient.
+
+To see explicitly that a \emph{positive} witness suffices, consider the
+finite joint permutation and reduction action on the inner orbit and
+\(\SL_2(\ZZ/D\ZZ)\). In this finite image the inverses of the two
+generators are nonnegative powers of those generators. Replacing inverse
+letters accordingly retains both reduction modulo \(D\) and the image
+of the pair.
+\end{proof}
+
+\section{Verification and scope}
+
+The accompanying Lean files prove the group-theoretic theorem, starting
+from a field \(F\) with \(\texttt{Nat.card}\ F\ge4\) and two elements
+of \(\SL_2(F)/Z(\SL_2(F))\) whose subgroup closure is the whole group.
+The conclusion of \texttt{Chen.psl\_noncongruence} quantifies over
+every \(D>0\) and produces a word with identity matrix modulo \(D\)
+whose output is not simultaneously conjugate to the input. The CRT
+proof works one prime at a time, using the two consequences
+\(T^D=U^D=1\) and \(T^aU^b=U^bT^a\) when \(D\mid ab\).
+The geometric interpretation in Corollary~\ref{cor:moduli} is a citation,
+not a formalization of moduli stacks.
+
+For an independent finite check, we enumerate projective matrices and
+partition pairs into simultaneous conjugacy classes, first fixing a
+class representative of the first entry, then taking centralizer
+orbits of the second. A subgroup closure test detects generating pairs.
+The following inner component degrees agree with \cite[App.~B.2,
+Table~5]{chen18}, counting multiplicities. The superscript in parentheses
+denotes repetition, not exponentiation.
+\begin{center}
+\begin{tabular}{@{}rl@{}}
+\toprule
+\(q\)&Degrees of inner components\\
+\midrule
+\(4,5\)&\(10^{(2)},18\)\\
+\(7\)&\(7^{(2)},32^{(2)},36\)\\
+\(8\)&\(54^{(4)},70^{(3)}\)\\
+\(9\)&\(15^{(4)},20^{(2)},24^{(2)},32^{(2)}\)\\
+\(11\)&\(22^{(2)},30^{(2)},36,64,72^{(2)},80^{(2)}\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+Across the eight fields with \(q\le11\) this accounts for all
+\(854\,820\) ordered pairs, of which \(650\,130\) generate.
+A separate computation enumerates all signed triples over the 23 finite
+fields of order at most 49. It verifies that every orbit on which
+\(T\) has a full cycle contains one of the exceptional configurations
+in Lemma~\ref{lem:regular}. Neither computation is used to infer the
+uniform statement.
+
+\begin{thebibliography}{9}\small\setlength{\itemsep}{1pt}
+\bibitem{chen18}
+W.~Y. Chen, \emph{Moduli interpretations for noncongruence modular
+curves}, Math. Ann. \textbf{371} (2018), 41--126.
+\doi{10.1007/s00208-017-1575-6}; \refarx{1510.05687}.
+
+\bibitem{annals}
+W.~Y. Chen, \emph{Nonabelian level structures, Nielsen equivalence, and
+Markoff triples}, Ann. of Math. (2) \textbf{199} (2024), 301--443.
+\doi{10.4007/annals.2024.199.1.5}.
+
+\bibitem{survey}
+W.~Y. Chen, \emph{Noncongruence modular curves as Hurwitz spaces},
+\refarx{2510.12003}.
+
+\bibitem{stable}
+W.~Y. Chen, \emph{Stable reduction and large Nielsen orbits on
+generalized Markoff surfaces}, \refarx{2610.16407}.
+
+\bibitem{clt}
+W.~Y. Chen, A.~Lubotzky, and P.~H. Tiep,
+\emph{Non-congruence presentations of finite simple groups},
+Atti Accad. Naz. Lincei Cl. Sci. Fis. Mat. Natur. \textbf{36} (2025),
+445--483. \doi{10.4171/RLM/1078}.
+\end{thebibliography}
+\end{document}

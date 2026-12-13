@@ -1,0 +1,13 @@
+name = "ChenPSL"
+version = "1.0.0"
+defaultTargets = ["ChenPSL"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "ChenPSL"
+srcDir = "lean"
+roots = ["Conclusion"]

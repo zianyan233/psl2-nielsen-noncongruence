@@ -1,0 +1,20 @@
+{
+  "title": "Noncongruence of the Nielsen components of PSL₂ over finite fields",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "Every generating pair of PSL₂(F_q), for every prime power q≥4, has a noncongruence stabilizer under the positive Nielsen action, modulo simultaneous inner conjugacy. For each modulus D an explicit existence proof produces a positive Nielsen word whose homology matrix reduces to the identity modulo D and whose action moves the pair. The smaller cases q=2,3 have congruence stabilizers. This answers the all-components question at the end of Section 5.6 of Chen’s Annals of Mathematics paper; it is not a statement about absolute Nielsen classes or general finite simple groups.",
+  "creators": [
+    {
+      "name": "Wang, Yuanhongde",
+      "orcid": "0009-0002-0915-1481"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "noncongruence subgroups",
+    "Nielsen equivalence",
+    "modular curves",
+    "Lean 4"
+  ]
+}

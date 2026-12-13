@@ -1,5 +1,7 @@
 # Noncongruence of the Nielsen components of PSL₂ over finite fields
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25146443.svg)](https://doi.org/10.5281/zenodo.25146443)
+
 For every finite field F with at least four elements, every generating pair of PSL₂(F), and every positive modulus D, some positive Nielsen word has homology matrix I modulo D but moves the pair up to simultaneous inner conjugacy.
 
 * [One-page interface](CROSSWALK.md): translation to Chen's unnumbered question, Annals of Mathematics 199 (2024), p. 422. Includes the small exceptions q=2,3.
